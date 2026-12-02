@@ -28,7 +28,7 @@ test.describe('SauceLabs Shopping Cart Suite', () => {
     });
 
     /******************* TEST CASES *************************/ 
-    // 20261202 update
+    // 20261202 update 2
     // TEST CASE 1: Add Single Item to Cart and Verify
     test('TC_CRT_01: Add Single Item to Cart and Verify', async ({page}) => {
 
