@@ -27,7 +27,7 @@ test.describe('SauceLabs Shopping Cart Suite', () => {
         
     });
 
-    /******************* TEST CASES ***********************/ 
+    /******************* TEST CASES ************************/ 
     // TEST CASE 1: Add Single Item to Cart and Verify
     test('TC_CRT_01: Add Single Item to Cart and Verify', async ({page}) => {
 
@@ -45,6 +45,7 @@ test.describe('SauceLabs Shopping Cart Suite', () => {
 
         const backPackCartPrice = cartPage.backpackCard.locator('.inventory_item_price');
         await expect(backPackCartPrice).toHaveText('$29.99');
+
     });
   
     // TEST CASE 2: Add Multiple Items to Cart and Verify
